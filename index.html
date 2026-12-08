@@ -97,6 +97,20 @@
   if(!app)return;
   var android=/Android/i.test(ua),ios=/iPhone|iPad|iPod/i.test(ua);
   if(!android&&!ios)return;
+  // iPhone: a full-width banner pointing at the ••• menu (top right). Never
+  // blocks; dismissing hides it for this visit.
+  if(ios&&app!=='whatsapp'){
+    d.addEventListener('DOMContentLoaded',function(){
+      try{if(w.sessionStorage.getItem('sika_iab_banner_closed')==='1')return;}catch(e){}
+      var css=d.createElement('style');
+      css.textContent='#sika-iab-tip{position:sticky;top:0;left:0;right:0;width:100%;box-sizing:border-box;z-index:2147483600;margin:0;padding:12px 44px 12px 16px;background:#073c2f;color:#fff;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;display:flex;gap:10px;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.18)}#sika-iab-tip .txt{flex:1}#sika-iab-tip .arrow{font-size:26px;line-height:1;font-weight:800;color:#c7ff63;animation:sikaIabNudge 1.2s ease-in-out infinite}@keyframes sikaIabNudge{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-4px)}}@media (prefers-reduced-motion:reduce){#sika-iab-tip .arrow{animation:none}}#sika-iab-tip button{position:absolute;right:8px;top:50%;transform:translateY(-50%);border:0;background:none;color:#fff;font-size:22px;line-height:1;padding:8px;opacity:.8}';
+      d.head.appendChild(css);
+      var tip=d.createElement('div');tip.id='sika-iab-tip';tip.setAttribute('role','note');
+      tip.innerHTML='<span class="txt">Tap <b>•••</b> then <b>‘Open in browser’</b> to install Sika</span><span class="arrow" aria-hidden="true">↗</span><button type="button" aria-label="Dismiss">×</button>';
+      d.body.insertBefore(tip,d.body.firstChild);
+      tip.querySelector('button').addEventListener('click',function(){try{w.sessionStorage.setItem('sika_iab_banner_closed','1');}catch(e){}tip.remove();});
+    });
+  }
   var q=new URLSearchParams(w.location.search),left=false;
   d.addEventListener('visibilitychange',function(){if(d.visibilityState==='hidden')left=true;});
   w.addEventListener('pagehide',function(){left=true;});

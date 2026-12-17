@@ -375,3 +375,8 @@ svg text{font-family:Arial,sans-serif;font-weight:800}
 @media(max-width:420px){.dl-top{width:34px;height:34px}.dl-top svg{width:16px;height:16px}}
 @media(max-width:355px){.dl-top{margin-left:auto}.mobile-menu{margin-left:10px}}
 @media(prefers-reduced-motion:reduce){.dl-arrow,.dl-tray,.dl-btn:after,.dl-ico:before,.ga-art *{animation:none!important}}
+
+/* brand logo (replaces the plain "S" mark) */
+.brand-logo{display:block;flex:none;width:42px;height:42px;border-radius:12px;object-fit:cover}
+@media(max-width:800px){.brand-logo{width:36px;height:36px;border-radius:10px}}
+@media(max-width:420px){.brand-logo{width:34px;height:34px}}

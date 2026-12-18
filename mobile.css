@@ -1,0 +1,102 @@
+.mh {scroll-padding-top:72px;scroll-padding-bottom:88px;background:#fffef9}
+.mh .site-chrome header{height:66px;padding:0 19px;display:flex;gap:18px;align-items:center}
+.mh .brand{margin-right:auto;font-size:19px;letter-spacing:-.7px}
+.mh .brand img{width:35px;height:35px}
+.mh-how{color:white;font-size:14px;font-weight:600;text-decoration:none;line-height:44px}
+.mh header :is(.dl-top,.button,nav),.mh footer>a{display:none}
+.mh .mobile-menu{display:block}
+.mh .mobile-menu summary{width:44px;height:44px;margin-right:-9px;align-items:center;justify-content:center}
+.mh .mobile-menu div{max-height:65vh;overflow:auto}
+.mh .hero{padding:30px 20px 22px;background:#fffef9}
+.mh .hero-grid{display:flex;flex-direction:column;gap:21px;max-width:480px}
+.mh .hero-copy{width:100%;padding:0}
+.mh .hero h1{font:750 min(11.95vw,60px)/.99 Arial,sans-serif;letter-spacing:-.063em;margin:0}
+.mh h1 em,.mh-panel h2 em{font:italic 600 1.08em/1 Georgia,serif;letter-spacing:-.052em;position:relative;isolation:isolate}
+.mh h1 em:after{content:'';position:absolute;bottom:5%;left:0;width:103%;height:18%;background:var(--lime);border-radius:55% 40%;z-index:-1;transform:rotate(-2deg)}
+.mh .hero .lead{margin:14px 0 0;font-size:clamp(15px,4.25vw,18px);color:#43574d;line-height:1.48}
+.mh .hero-visual{width:100%;aspect-ratio:1.72;background-size:cover;margin:0;border-radius:20px;box-shadow:none}
+.mh .hero .actions{width:100%;margin:0;display:grid;grid-template-columns:1fr;gap:5px}
+.mh .hero .actions a,.mh-go{width:100%;min-height:56px;font-size:18px;font-weight:700}
+.mh .hero .actions .whatsapp-cta{gap:8px;font-size:15px;background:none;border:0;min-height:46px}
+.mh #how-it-works{background:#eef7ee;padding:34px 20px;color:var(--ink);scroll-margin-top:0}
+.mh .demo-head h2,.mh-panel h2{font:bold min(8.65vw,42px)/1.07 Arial,sans-serif;letter-spacing:-.052em;margin:0;color:inherit}
+.mh .demo-head p,.mh-panel p{margin:12px 0 0;line-height:1.5;font-size:16px;color:#43574d}
+.mh .demo-grid{display:flex;flex-direction:column;gap:18px}
+.mh .demo-copy{display:contents}
+.mh .demo-stage{order:1;gap:10px;padding:0}
+.mh .iphone{width:min(56vw,25svh,235px)}
+.mh .demo-toggle{padding:10px 18px;min-height:40px}
+.mh .demo-steps{order:2;width:100%;max-width:490px;align-self:center;gap:5px}
+.mh .demo-step{padding:8px 11px;background:none;border:1px solid transparent;align-items:center;gap:6px;min-height:46px;transform:none}
+.mh .demo-step .n{width:29px;height:29px}
+.mh .demo-step.is-active{background:white;border-color:#a4d5b2;box-shadow:0 3px 10px #123d2709}
+.mh .demo-step b{margin:0;font-size:16px}
+.mh .demo-step small{font-size:14px;line-height:1.38}
+.mh .demo-step:not(.is-active) small{display:none}
+.mh-panel{background:#fffef9;padding:42px max(20px,calc((100% - 480px)/2));margin:0;color:var(--ink)}
+.mh-choices,.mh-period{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:22px 0 12px}
+.mh-panel button{border:1px solid #c8d9cd;color:inherit;background:transparent;min-height:42px;font:bold 14px Arial;padding:0 13px;border-radius:99px;cursor:pointer}
+.mh-panel button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.mh-example>div{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:12px;padding:17px 0;border-bottom:1px solid var(--line)}
+.mh-example .m-art{font-size:12px;justify-self:center}
+.mh-example small{display:block;font-size:14px;color:#526659}
+.mh-example time{font-size:14px;font-weight:bold;font-variant-numeric:tabular-nums}
+.mh-sellers p.mh-note{margin-top:18px;font-size:15px}
+.mh-setup,.mh-final{background:var(--ink);color:white}
+.mh-panel em{color:var(--lime)}
+.mh .mh-setup ol{padding:0;margin:28px 0 0;list-style:none;counter-reset:steps}
+.mh .mh-setup li{display:block;position:relative;padding:0 0 22px 48px;counter-increment:steps}
+.mh-setup li:before{content:counter(steps);position:absolute;left:0;top:0;border-radius:50%;height:32px;width:32px;line-height:32px;text-align:center;color:var(--lime);border:1px solid #77a780;font-weight:bold}
+.mh-setup strong{font-size:18px;line-height:1.2;letter-spacing:-.03em}
+.mh-setup li p,.mh-final p{color:#d5e8db;margin:5px 0 0}
+.mh-link{display:inline-flex;align-items:center;gap:9px;font-weight:bold;min-height:44px;color:inherit;text-decoration:underline;text-underline-offset:5px}
+.mh-setup a{color:var(--lime)}
+.mh main .ticker{position:relative;top:auto;padding:0 14px;height:48px;background:#f1f7eb}
+.mh-panel label{display:block;margin:20px 0 6px;font-size:14px;font-weight:bold}
+#mh-country{color:var(--ink);background:#fff;width:100%;padding:12px;border-radius:12px;border:1px solid #97b9a7;font:16px Arial;min-height:49px}
+.mh-plan{background:#eaf6eb;border:1px solid #cae1ce;padding:21px 17px;border-radius:22px;margin-top:16px}
+.mh-plan-name{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.mh-plan-name strong{font-size:25px;letter-spacing:-.04em}
+.mh-period{margin:0;gap:0;border-radius:24px;background:white}
+.mh-period button{border:none;min-height:39px}
+.mh-price{margin-top:18px;font-size:16px}
+.mh-price strong{font-size:44px;line-height:1.05;letter-spacing:-.055em}
+.mh-plan p.mh-cost{margin:8px 0 0;font-size:15px}
+.mh-plan ul{list-style:none;margin:18px 0;padding:14px 0 0;border-top:1px solid #bddbc7}
+.mh-plan li{font-size:15px;line-height:1.5;padding:4px 0 4px 23px;position:relative}
+.mh-plan li:before{content:'✓';position:absolute;left:0;font-weight:bold;color:#16733c}
+.mh-go{display:flex;align-items:center;justify-content:center;border-radius:40px;background:var(--lime);color:var(--ink);text-decoration:none}
+.mh-plan .mh-go{background:var(--ink);color:white}
+.mh-plan small{display:block;text-align:center;margin:11px 0 0;font-size:13px}
+.mh #faq{padding-top:8px;padding-bottom:36px}
+.mh #faq h2{margin-bottom:14px}
+.mh #faq details{border:none;border-bottom:1px solid var(--line);padding:0;border-radius:0;background:none;margin:0}
+.mh #faq summary{padding:17px 26px 17px 0;position:relative;cursor:pointer;list-style:none;font-size:17px;line-height:1.32;font-weight:700}
+.mh #faq summary::-webkit-details-marker{display:none}
+.mh #faq summary:after{content:'+';position:absolute;right:0;top:12px;font-size:23px;color:#168451}
+.mh #faq details[open] summary:after{content:'−'}
+.mh #faq details p{margin:0;padding:0 0 18px}
+.mh #faq a{margin:18px 0 0;color:#12603e}
+.mh-final{text-align:center}
+.mh-final p{margin:18px auto 23px;max-width:320px}
+.mh-android{display:inline-block;margin:20px 0 0;color:white;text-underline-offset:4px}
+.mh-dock{position:fixed;bottom:0;left:0;right:0;padding:10px 18px calc(10px + env(safe-area-inset-bottom));background:#fffef9f7;box-shadow:0 -3px 16px #073c2f12;z-index:18}
+.mh-dock .mh-go{min-height:50px;max-width:480px;margin:auto}
+.mh footer{padding:24px 20px calc(24px + env(safe-area-inset-bottom))}
+.mh :focus-visible{outline:3px solid #ea8b2a;outline-offset:3px}
+@media(max-height:760px){.mh .hero{padding-top:21px}.mh .hero-grid{gap:15px}}
+@media(max-width:375px){.mh-choices button{padding:0 9px;font-size:13px}.mh .site-chrome header{gap:9px;padding:0 14px}.mh-period button{padding:0 10px}.mh-example>div{grid-template-columns:53px 1fr auto;gap:9px}}
+.mh .mobile-menu summary{display:flex;flex-direction:column;gap:5px}
+.mh .mobile-menu summary span{width:25px;flex:0 0 2px}
+.mh .mobile-menu summary::-webkit-details-marker{display:none}
+.mh .mobile-menu div{top:48px;min-width:214px}
+.mh .mobile-menu div a{display:flex;align-items:center;min-height:44px}
+.mh #start ol li{border:0;background:none}
+.mh #start ol li:before{content:counter(steps);background:var(--lime);color:var(--ink);border:0;font-weight:800;display:grid;place-items:center;line-height:1}
+.mh .mh-example .art-bottle{font-size:9px}
+.mh .mh-example>div:nth-child(2) .art-bottle{filter:hue-rotate(85deg)}
+.mh .mh-example>div:nth-child(3) .art-bottle{filter:hue-rotate(200deg)}
+.mh .mh-dock[hidden]{display:none}
+.mh main .ticker{z-index:0}
+.mh #start,.mh #faq,.mh #pricing,.mh #features,.mh #download{scroll-margin-top:0}
+@media(max-width:340px){.mh .brand{font-size:16px}.mh-how{font-size:13px}.mh .mobile-menu{margin-left:0}}

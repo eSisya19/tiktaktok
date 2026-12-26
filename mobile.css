@@ -100,3 +100,10 @@
   .mh header .dl-top svg{width:15px;height:15px}
 }
 .mh .hero h1.mh-duo{font-size:min(10.1vw,52px);line-height:1.04}
+
+/* Facebook = blue */
+.mh .mh-example>div.mh-fb{background:#e6f0ff;border-bottom-color:transparent;border-radius:16px;margin:8px -10px;padding:17px 10px}
+.mh .mh-example>div.mh-both{background:linear-gradient(100deg,transparent 30%,#e6f0ff);border-radius:16px;border-bottom:0;margin:0 -10px;padding:17px 10px}
+.mh .mh-example .mh-fb time{color:#1468e0}
+.mh #faq details.fb-q[open]{background:#e6f0ff;margin:10px -12px;padding:0 12px;border-radius:16px;border-bottom:0}
+.mh #faq .fb-q summary:after{color:#1468e0}

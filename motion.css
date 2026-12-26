@@ -382,7 +382,7 @@ svg text{font-family:Arial,sans-serif;font-weight:800}
 @media(max-width:420px){.brand-logo{width:34px;height:34px}}
 
 /* WhatsApp + Facebook */
-h1.h1-duo{text-wrap:balance;font-size:clamp(46px,5vw,78px);line-height:.98}
+h1.h1-duo{font-size:clamp(40px,4.45vw,70px);line-height:.98}
 .channels{padding:64px max(4vw,28px);background:var(--paper);border-bottom:1px solid var(--line);scroll-margin-top:120px}
 .ch-wrap{max-width:1200px;margin:0 auto}
 .channels h2{margin:8px 0 10px}
@@ -402,3 +402,85 @@ h1.h1-duo{text-wrap:balance;font-size:clamp(46px,5vw,78px);line-height:.98}
 .m-shead b.m-logo,.m-notif b.m-logo{display:grid}
 @media(max-width:800px){h1.h1-duo{font-size:clamp(40px,11vw,64px)}}
 @media(max-width:700px){.channels{padding:38px 20px;scroll-margin-top:0}.channels .tag{margin:0}.channels h2{font-size:min(8.65vw,42px);line-height:1.07;letter-spacing:-.052em}.ch-lead{font-size:16px;margin-bottom:18px}.ch-grid{grid-template-columns:1fr;gap:10px}.ch-card{padding:18px 20px}.ch-card h3{font-size:21px;margin-bottom:9px}.ch-card ul{font-size:16px;gap:6px}}
+
+/* ---------- Facebook = blue ----------
+   .fb          the words, inside running text
+   .fb-sticker  a tilted Story sticker, for headings */
+:root{--fb:#1468e0;--fb-bright:#1877f2;--fb-deep:#0a3f97;--fb-tint:#e6f0ff;--fb-sky:#9cc8ff}
+.nw{white-space:nowrap}
+.fb{color:var(--fb);font-weight:700}
+.tag .fb,summary .fb,.mobile-menu .fb,aside .fb{font-weight:inherit}
+.final-cta .fb,.mh-setup .fb,.mh-final .fb{color:var(--fb-sky)}
+.fb-sticker{display:inline-block;white-space:nowrap;padding:.03em .17em .09em;margin:.03em 0;border-radius:.2em;background:var(--fb);color:#fff;transform:rotate(-2deg);box-shadow:.045em .065em 0 var(--fb-deep)}
+h1 .fb-sticker{animation:fb-stick .6s cubic-bezier(.2,1.5,.4,1) .35s both}
+@keyframes fb-stick{from{transform:rotate(7deg) scale(.86)}}
+h3 .fb-sticker{border-radius:.25em;padding:.06em .3em .1em}
+
+/* hero photo: green light one side, blue the other */
+@media(min-width:801px){.hero-visual{box-shadow:-26px 30px 70px -18px #18a85b55,30px 30px 80px -14px #1877f280}}
+
+/* WhatsApp + Facebook section */
+.channels{background:radial-gradient(620px 460px at 100% 60%,#cfe1ff 0,transparent 70%),var(--paper)}
+.channels .tag .fb{color:var(--fb)}
+.ch-card{position:relative;overflow:hidden;min-height:250px;padding-right:46%}
+.ch-fb{background:linear-gradient(150deg,#1877f2,#0c4fb8);color:#fff}
+.ch-fb .fb{color:#fff}
+.ch-fb li:before{color:#bfdcff}
+.ch-new{background:#fff;color:var(--fb)}
+.ch-art{position:absolute;top:0;right:0;bottom:0;width:44%}
+.ch-rings i{position:absolute;display:grid;place-items:center;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle,#fff 0 60%,transparent 61%),conic-gradient(#18a85b 0 82deg,transparent 82deg 90deg,#18a85b 90deg 172deg,transparent 172deg 180deg,#18a85b 180deg 262deg,transparent 262deg 270deg,#18a85b 270deg 352deg,transparent 352deg)}
+.ch-rings i:nth-child(1){top:22px;left:8%;font-size:10px}
+.ch-rings i:nth-child(2){top:74px;right:18px;font-size:10px}
+.ch-rings i:nth-child(3){bottom:16px;left:14%;font-size:10px}
+.ch-stories .st{position:absolute;left:50%;top:50%;display:grid;place-items:center;width:124px;height:200px;margin:-100px 0 0 -62px;border-radius:18px;border:3px solid #fff;box-shadow:0 14px 28px #052a6b66;font-size:12px}
+.ch-stories .st b{position:absolute;top:9px;left:9px;right:9px;height:3px;border-radius:3px;background:#ffffff80;overflow:hidden}
+.ch-stories .st1{background:linear-gradient(160deg,#dcebff,#9cc3fb);transform:translateX(-66px) rotate(-12deg) scale(.84)}
+.ch-stories .st1 .m-art{left:-1.9em}.ch-stories .st2 .m-art{left:1.7em}
+.ch-stories .st2{background:linear-gradient(160deg,#cfe3ff,#7fb0f7);transform:translateX(66px) rotate(11deg) scale(.84)}
+.ch-stories .st3{background:linear-gradient(160deg,#eaf3ff,#a9cbff);transform:rotate(-2deg)}
+.ch-stories .st3 b{background:#0a3f9740}
+.ch-stories .st3 b:after{content:"";display:block;height:100%;background:#fff;transform-origin:0 50%;animation:fb-prog 4s linear infinite}
+@keyframes fb-prog{0%{transform:scaleX(0)}90%,100%{transform:scaleX(1)}}
+
+/* tutorial: the Facebook row, then the whole phone, go blue */
+.m-row.r-fb{background:var(--fb-tint);border-color:#a9cbfb}
+.m-row.r-fb .m-sw.on{background:var(--fb-bright)}
+.m-dest{transform:rotate(-3deg);border-radius:.6em}
+.m-dest.d-fb{background:var(--fb)}
+.s5{isolation:isolate}
+.s5:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(170deg,#1877f2,#07357f)}
+.s5.is-active:before{animation:fb-flood .6s ease 1.65s both}
+@keyframes fb-flood{from{opacity:0;transform:translateY(35%)}to{opacity:1;transform:none}}
+.s5 .m-shead small{color:#d3e4fb}
+.sl2{background:linear-gradient(160deg,#e2eeff,#9fc5ff)}
+.sl3{background:linear-gradient(160deg,#d2e4ff,#77abf6)}
+.iphone[data-scene="4"]{animation:m-float 7s ease-in-out infinite,fb-glow .8s ease 1.65s both}
+@keyframes fb-glow{to{box-shadow:inset 0 0 0 2px #5f8fd6,inset 0 0 0 6px #0a0f0d,0 30px 100px 6px #1877f299,0 18px 30px -18px #0009}}
+.m-chip.c3{padding:0;gap:0;overflow:hidden;border:0;background:var(--fb)}
+.m-chip.c3>span{padding:9px 13px}
+.m-chip.c3>span:first-child{background:#127a42;clip-path:polygon(0 0,100% 0,calc(100% - 9px) 100%,0 100%);padding-right:17px}
+.m-chip.c3>span:last-child{padding-left:7px}
+
+/* article */
+.card.card-duo{background:linear-gradient(112deg,#f1fbf4 0 46%,#e6f0ff 74%);border-color:#bcd4f3}
+.card-duo .m-mini{background:linear-gradient(112deg,#e3f6ea 0 46%,#cfe1ff 74%)}
+.trust .fb-line{display:block;margin-top:14px;padding:12px 16px;border-radius:12px;background:var(--fb-tint);color:#17386d}
+.trust .fb-line .fb{color:var(--fb)}
+#faq details.fb-q[open]{margin:10px 0;padding:18px 20px;border-radius:16px;border:0;background:var(--fb-tint)}
+#faq details.fb-q[open]+details{border-top:0}
+#faq .fb-q summary::marker{color:var(--fb)}
+
+@media(max-width:1000px) and (min-width:701px){.ch-card{padding-right:28px;padding-bottom:240px}.ch-art{width:100%;top:auto;height:230px}}
+@media(max-width:700px){
+  .channels{background:linear-gradient(180deg,var(--paper) 55%,#d5e5ff)}
+  .ch-card{min-height:0;padding:20px 38% 20px 20px}
+  .ch-art{width:38%}
+  .ch-rings i{width:62px;height:62px}
+  .ch-rings i:nth-child(n){font-size:6px}
+  .ch-rings i:nth-child(1){top:12px;left:8%}.ch-rings i:nth-child(2){top:44px;right:10px}.ch-rings i:nth-child(3){bottom:8px;left:12%}
+  .ch-stories .st{width:74px;height:120px;margin:-60px 0 0 -37px;border-radius:12px;border-width:2px;font-size:7.4px}
+  .ch-stories .st b{top:6px;left:6px;right:6px}
+  .ch-stories .st1{transform:translateX(-33px) rotate(-12deg) scale(.8)}
+  .ch-stories .st2{transform:translateX(33px) rotate(11deg) scale(.8)}
+}
+@media(prefers-reduced-motion:reduce){h1 .fb-sticker,.ch-stories *:after,.s5.is-active:before{animation:none!important}}

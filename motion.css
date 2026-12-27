@@ -484,3 +484,5 @@ h3 .fb-sticker{border-radius:.25em;padding:.06em .3em .1em}
   .ch-stories .st2{transform:translateX(33px) rotate(11deg) scale(.8)}
 }
 @media(prefers-reduced-motion:reduce){h1 .fb-sticker,.ch-stories *:after,.s5.is-active:before{animation:none!important}}
+
+.hero .feature-link{margin-top:34px}

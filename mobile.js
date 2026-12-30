@@ -3,6 +3,9 @@
   const mobile = matchMedia('(max-width: 700px)');
   const q = selector => document.querySelector(selector);
   const main = q('main'), header = q('header'), demo = q('.demo');
+  const earn = q('#earn'), questions = [...q('#faq').childNodes];
+  const earnQuestions = [...q('#faq').querySelectorAll('.earn-question')];
+  const desktopFaq = q('#faq');
   const original = [...main.childNodes], nav = q('.mobile-menu div');
   const oldMenu = [...nav.childNodes], heading = q('.demo-head');
   const oldHeading = [...heading.childNodes];
@@ -14,7 +17,7 @@
       <div class="hero-copy"><h1 class="mh-duo">WhatsApp Status<br>+ <span class="nw"><span class="fb-sticker">Facebook Stories</span></span><br>posted <em>for you.</em></h1>
       <p class="lead">Add your products once. Sika posts them to your WhatsApp Status, groups and <span class="fb">Facebook Page Stories</span> every day, at the time you choose.</p></div>
       <div class="hero-visual" role="img" aria-label="A seller using Sika to schedule her weekend collection"></div>
-      <div class="actions"><a class="button primary-cta" data-start>Start using Sika</a><a class="button whatsapp-cta" data-chat>${wa} Chat with Sika on WhatsApp</a></div>
+      <div class="actions"><a class="button primary-cta" data-start>Start using Sika</a><a class="button whatsapp-cta" data-chat>${wa} Chat with Sika on WhatsApp</a></div><a class="earn-invite" href="#earn"><span aria-hidden="true">✦</span> Earn with your Sika promo code ↗</a>
     </div></section>
     <section class="channels" id="channels" aria-labelledby="ch-title"><div class="ch-wrap"><p class="tag">Now on <span class="fb">Facebook</span> too</p><h2 id="ch-title">One catalogue. WhatsApp and <span class="fb-sticker">Facebook</span></h2><p class="ch-lead">Add a product once and choose where Sika shares it.</p><div class="ch-grid"><div class="ch-card ch-wa"><h3>WhatsApp</h3><ul><li>Your Status</li><li>Groups you’re allowed to post in</li></ul><div class="ch-art ch-rings" aria-hidden="true"><i><span class="m-art art-dress"></span></i><i><span class="m-art art-bag"></span></i><i><span class="m-art art-shoe"></span></i></div></div><div class="ch-card ch-fb"><h3><span class="fb">Facebook</span> <span class="ch-new">New</span></h3><ul><li>Stories on your <span class="fb">Facebook Page</span></li><li>Same products, no reposting by hand</li></ul><div class="ch-art ch-stories" aria-hidden="true"><i class="st st1"><b></b><span class="m-art art-watch"></span></i><i class="st st2"><b></b><span class="m-art art-bag"></span></i><i class="st st3"><b></b><span class="m-art art-dress"></span></i></div></div></div></div></section>
     <div id="mh-demo"></div>
@@ -72,8 +75,10 @@
     content.querySelectorAll('[data-chat]').forEach(a=>{ a.href=chat.href; a.target='_blank'; a.rel='noopener noreferrer'; });
     main.replaceChildren(content);
     q('#mh-demo').replaceWith(demo);
+    q('#faq').before(earn);
+    q('#faq').append(...earnQuestions);
     heading.innerHTML='<h2 id="demo-title">See how Sika works</h2><p>Follow a product from your gallery to WhatsApp and <span class="fb">Facebook</span>. Tap a step to replay it.</p>';
-    nav.innerHTML='<a href="#channels">WhatsApp + <span class="fb">Facebook</span></a><a href="#how-it-works">How it works</a><a href="#features">Seller examples</a><a href="#start">Getting started</a><a href="#faq">Questions</a><a href="https://trysikanow.com/download/Sika.apk" download="Sika.apk">Download Android app</a>';
+    nav.innerHTML='<a href="#channels">WhatsApp + <span class="fb">Facebook</span></a><a href="#how-it-works">How it works</a><a href="#features">Seller examples</a><a href="#start">Getting started</a><a class="earn-nav" href="#earn">Earn with Sika <small>New</small></a><a href="#faq">Questions</a><a href="https://trysikanow.com/download/Sika.apk" download="Sika.apk">Download Android app</a>';
     const menu = q('.mobile-menu');
     function close(e){ if(!menu.contains(e.target)||e.target.closest('a'))menu.open=false; }
     document.addEventListener('click',close);
@@ -83,8 +88,8 @@
     });
     const dock=q('.mh-dock'), first=q('.actions .primary-cta'), last=q('.mh-final'), tutorial=q('.mh-setup a');
     function update(){
-      const link=tutorial.getBoundingClientRect();
-      dock.hidden=first.getBoundingClientRect().bottom>header.getBoundingClientRect().bottom || last.getBoundingClientRect().top<innerHeight ||
+      const link=tutorial.getBoundingClientRect(), reward=earn.getBoundingClientRect();
+      dock.hidden=(reward.top<innerHeight && reward.bottom>innerHeight-110) || first.getBoundingClientRect().bottom>header.getBoundingClientRect().bottom || last.getBoundingClientRect().top<innerHeight ||
         (link.top<innerHeight && link.bottom>innerHeight-98) || menu.open;
     }
     addEventListener('scroll',update,{passive:true});addEventListener('resize',update);menu.addEventListener('toggle',update);
@@ -94,6 +99,7 @@
       document.removeEventListener('click',close);menu.open=false;
       document.documentElement.classList.remove('mh');
       nav.replaceChildren(...oldMenu);heading.replaceChildren(...oldHeading);
+      desktopFaq.replaceChildren(...questions);
       main.replaceChildren(...original);cleanup=null;
     };
   }

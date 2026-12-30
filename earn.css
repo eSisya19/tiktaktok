@@ -1,0 +1,56 @@
+.earn-nav{white-space:nowrap}
+.earn-nav small{background:#2854df;color:white;border-radius:20px;padding:3px 7px;font-size:11px;font-weight:700}
+@media(min-width:981px) and (max-width:1410px){
+  header{gap:14px;padding:0 2vw}header nav{gap:14px;font-size:14px}
+}
+@media(min-width:981px) and (max-width:1150px){
+  header nav{gap:10px;font-size:13px}header .dl-top span{display:none}header .dark{padding:10px}
+}
+.hero .earn-invite{display:block;text-align:center;color:#234ac6;text-decoration:none;font-size:15px;font-weight:bold;padding:10px 0}
+.hero .earn-invite:hover{text-decoration:underline}
+#earn{scroll-margin-top:140px;max-width:none;margin:0;padding:76px 6vw;background:radial-gradient(ellipse at 98% 10%,#477dfb,transparent 53%),linear-gradient(118deg,#09246a,#163cc1 68%,#1949d8);color:white;text-align:left}
+.earn-wrap{display:grid;max-width:1110px;margin:auto;grid-template-columns:1.1fr 1fr;column-gap:6%;align-items:center}
+.earn-label{color:#d7ebff;font-weight:bold;display:flex;gap:9px;align-items:center}
+.earn-label span{color:var(--lime);font-size:24px}
+#earn h2{font-size:clamp(36px,4.2vw,62px);letter-spacing:-.055em;line-height:1.01;color:white;margin:16px 0 20px}
+#earn p{color:#ecf3ff;line-height:1.5;font-size:18px;margin:12px 0;max-width:46ch}
+#earn strong{color:inherit}
+
+.earn-go{background:var(--lime);color:var(--ink);border-radius:50px;padding:13px 24px;display:inline-flex;align-items:center;justify-content:center;gap:22px;text-decoration:none;font-weight:700;margin-top:12px}
+.earn-go:hover{background:white}
+.earn-ticket{grid-column:2;grid-row:1/3;position:relative;background:#f9fcff;border-radius:26px;padding:30px 8%;color:#09246a;filter:drop-shadow(0 16px 22px #00134e33);line-height:1.4}
+
+.earn-ticket{margin:0;list-style:none;counter-reset:step}
+.earn-ticket li{position:relative;padding:18px 0 18px 54px;line-height:1.5;counter-increment:step;color:#34466d}
+.earn-ticket li+li{border-top:1px dashed #c0d1f1}
+.earn-ticket li:before{content:counter(step);position:absolute;left:0;top:19px;background:#e0edff;color:#163cc1;font-weight:bold;border-radius:50%;width:38px;height:38px;display:grid;place-items:center}
+#earn .earn-ticket strong{display:block;color:#09246a;font-size:20px;margin-bottom:4px}
+.earn-wrap{grid-template-rows:auto auto}
+.earn-story{align-self:end}
+.earn-bottom{align-self:start}
+@media(max-width:850px){
+  #earn{padding:40px max(16px,5vw) 50px;scroll-margin-top:0}
+  .earn-wrap{display:block;max-width:490px}
+  #earn h2{font-size:clamp(32px,10vw,47px);margin:8px 0 14px}
+  #earn p{font-size:16px}
+  .earn-ticket{margin:22px 0 8px;padding:6px 5%;border-radius:22px}
+  .earn-ticket li{padding-left:45px;font-size:15px}
+  .earn-go{width:100%;padding:14px 10px;gap:12px}
+  .hero .earn-invite{font-size:14px;grid-column:1/-1}
+}
+@media(min-width:701px) and (max-width:850px){#earn{scroll-margin-top:130px}}
+ #earn .earn-ticket li{display:block;margin:0;border-top:0} #earn .earn-ticket li+li{border-top:1px dashed #c0d1f1} #earn .earn-ticket li b{display:inline;font-size:inherit;color:inherit} #earn .earn-ticket li:before{position:absolute;left:0;top:19px}
+
+/* APK access is only useful on Android phones. Keep the web link at the top elsewhere. */
+html:not(.android-phone) a[download],
+html:not(.android-phone) a[href="#download"],
+html:not(.android-phone) .get-app{display:none!important}
+html:not(.android-phone) header .dark{
+  display:inline-flex;white-space:nowrap;background:var(--lime);color:var(--ink)
+}
+@media(max-width:980px){
+  html:not(.android-phone) header .dark{margin-left:auto;padding:0 13px;height:42px;font-size:14px;align-items:center}
+}
+@media(max-width:370px){
+  html:not(.android-phone) header .dark{padding:0 9px;font-size:12px}
+}
